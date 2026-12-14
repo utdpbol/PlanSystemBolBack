@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Pupe.Api/Pupe.Api.csproj" />
+  <Project Path="Pupe.Application/Pupe.Application.csproj" />
+  <Project Path="Pupe.Domain/Pupe.Domain.csproj" />
+  <Project Path="Pupe.Infrastructure/Pupe.Infrastructure.csproj" />
+</Solution>
